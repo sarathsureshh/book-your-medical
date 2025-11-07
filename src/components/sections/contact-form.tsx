@@ -12,7 +12,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Loader2 } from 'lucide-react';
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
+import { useToast } from "@/hooks/use-toast";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
@@ -38,6 +38,7 @@ function SubmitButton() {
 }
 
 export function ContactForm() {
+  const { toast } = useToast();
   const initialState: FormState = { message: '', success: false };
   const [state, formAction] = useFormState(submitContactForm, initialState);
 
@@ -49,18 +50,25 @@ export function ContactForm() {
       subject: '',
       message: '',
     },
-    // Set form errors from server action
     errors: state?.errors ? 
         Object.fromEntries(Object.entries(state.errors).map(([key, value]) => [key, { type: 'manual', message: value?.[0] }]))
         : {}
   });
 
   useEffect(() => {
+    if (state.message) {
+      toast({
+        title: state.success ? "Success!" : "Error",
+        description: state.message,
+        variant: state.success ? "default" : "destructive",
+      });
+    }
+
     if (state.success) {
         form.reset();
     }
-    if (state.message && !state.success && state.errors) {
-        // Re-populate form errors if they exist at the top level
+    
+    if (!state.success && state.errors) {
         Object.entries(state.errors).forEach(([key, value]) => {
             form.setError(key as keyof z.infer<typeof contactSchema>, {
                 type: 'manual',
@@ -68,7 +76,7 @@ export function ContactForm() {
             });
         });
     }
-  }, [state, form]);
+  }, [state, form, toast]);
 
   return (
     <Card className="w-full max-w-lg">
@@ -79,12 +87,6 @@ export function ContactForm() {
       <CardContent>
         <Form {...form}>
           <form action={formAction} className="space-y-6">
-            {state.message && (
-              <Alert variant={state.success ? 'default' : 'destructive'}>
-                <AlertTitle>{state.success ? "Success!" : "Error"}</AlertTitle>
-                <AlertDescription>{state.message}</AlertDescription>
-              </Alert>
-            )}
             <FormField
               control={form.control}
               name="name"

@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 };
 
 const teamMembers = [
-  { name: 'Dr. Evelyn Reed', role: 'Founder & CEO', imageId: 'team-1' },
-  { name: 'Marcus Chen', role: 'Chief Technology Officer', imageId: 'team-2' },
-  { name: 'Jasmine Patel', role: 'Head of Patient Experience', imageId: 'team-3' },
+  { name: 'Dr. Guru Kishore', role: 'Founder & CEO', imageId: 'team-1' },
+  { name: 'Aravind Kumar', role: 'Chief Technology Officer', imageId: 'team-2' },
+  { name: 'Prathibha Patel', role: 'Head of Patient Experience', imageId: 'team-3' },
 ];
 
 const values = [
