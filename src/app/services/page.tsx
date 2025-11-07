@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import type { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -7,7 +8,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Our Services',
-  description: 'Explore a wide range of medical services available for booking through MediBooker, from general consultations to specialized treatments.',
+  description: 'Explore a wide range of medical services available for booking through Book Your Medical, from general consultations to specialized treatments.',
 };
 
 const services = [

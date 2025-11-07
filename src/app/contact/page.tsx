@@ -1,14 +1,15 @@
+
 import type { Metadata } from 'next';
 import { ContactForm } from '@/components/sections/contact-form';
 import { Mail, Phone, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Get in touch with the MediBooker team. We are here to help with any questions or support you need.',
+  description: 'Get in touch with the Book Your Medical team. We are here to help with any questions or support you need.',
 };
 
 const contactInfo = [
-  { icon: Mail, label: 'Email', value: 'support@medibooker.com', href: 'mailto:support@medibooker.com' },
+  { icon: Mail, label: 'Email', value: 'support@bookyourmedical.com', href: 'mailto:support@bookyourmedical.com' },
   { icon: Phone, label: 'Phone', value: '+1 (555) 123-4567', href: 'tel:+15551234567' },
   { icon: MapPin, label: 'Address', value: '123 Health St, Wellness City, 12345', href: '#' },
 ];

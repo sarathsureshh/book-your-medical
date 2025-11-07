@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
@@ -7,7 +8,7 @@ const testimonials = [
   {
     name: 'Sarah L.',
     role: 'Patient',
-    quote: "MediBooker made finding a specialist so easy. The appointment reminders are a lifesaver! I can't imagine going back to the old way of booking.",
+    quote: "Book Your Medical made finding a specialist so easy. The appointment reminders are a lifesaver! I can't imagine going back to the old way of booking.",
     avatarId: 'testimonial-1',
   },
   {
@@ -33,7 +34,7 @@ export function Testimonials() {
             Trusted by Patients Like You
           </h2>
           <p className="max-w-2xl mx-auto text-muted-foreground md:text-lg">
-            Hear what our users are saying about their MediBooker experience.
+            Hear what our users are saying about their Book Your Medical experience.
           </p>
         </div>
         <Carousel

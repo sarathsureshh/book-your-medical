@@ -1,3 +1,4 @@
+
 import { CalendarCheck, Stethoscope, Clock, Users } from 'lucide-react';
 
 const features = [
@@ -29,7 +30,7 @@ export function Features() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">
-            Why Choose MediBooker?
+            Why Choose Book Your Medical?
           </h2>
           <p className="max-w-2xl mx-auto text-muted-foreground md:text-lg">
             We provide a seamless and trustworthy platform to manage all your healthcare needs.

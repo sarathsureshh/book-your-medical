@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import type { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -6,7 +7,7 @@ import { CheckCircle } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about MediBooker\'s mission to simplify healthcare access and meet the team dedicated to your well-being.',
+  description: 'Learn about Book Your Medical\'s mission to simplify healthcare access and meet the team dedicated to your well-being.',
 };
 
 const teamMembers = [
@@ -29,7 +30,7 @@ export default function AboutPage() {
     <div className="bg-background">
       <header className="py-16 md:py-24 bg-secondary text-center">
         <div className="container px-4 md:px-6">
-          <h1 className="font-headline text-4xl md:text-5xl font-bold">About MediBooker</h1>
+          <h1 className="font-headline text-4xl md:text-5xl font-bold">About Book Your Medical</h1>
           <p className="mt-4 max-w-3xl mx-auto text-muted-foreground md:text-lg">
             We are dedicated to revolutionizing the way you connect with healthcare providers.
           </p>
@@ -41,7 +42,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <h2 className="font-headline text-3xl font-bold">Our Mission</h2>
             <p className="text-muted-foreground leading-relaxed">
-              At MediBooker, our mission is to bridge the gap between patients and healthcare providers through innovative technology. We believe that everyone deserves easy, timely, and transparent access to quality medical care. By simplifying the appointment booking process, we empower individuals to take control of their health and well-being with confidence and ease.
+              At Book Your Medical, our mission is to bridge the gap between patients and healthcare providers through innovative technology. We believe that everyone deserves easy, timely, and transparent access to quality medical care. By simplifying the appointment booking process, we empower individuals to take control of their health and well-being with confidence and ease.
             </p>
             <p className="text-muted-foreground leading-relaxed">
                 We strive to create a healthier future where managing medical appointments is no longer a source of stress, but a seamless part of life.
@@ -86,7 +87,7 @@ export default function AboutPage() {
           <div className="text-center space-y-4">
             <h2 className="font-headline text-3xl font-bold">Meet Our Team</h2>
             <p className="max-w-2xl mx-auto text-muted-foreground md:text-lg">
-              The passionate individuals behind MediBooker.
+              The passionate individuals behind Book Your Medical.
             </p>
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">

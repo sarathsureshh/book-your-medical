@@ -1,3 +1,4 @@
+
 "use client";
 import { useState, useEffect } from 'react';
 
@@ -22,7 +23,7 @@ export default function PrivacyPage() {
           <div className="prose prose-lg dark:prose-invert max-w-none text-muted-foreground">
             <h2 className="font-headline text-2xl font-bold text-foreground">1. Introduction</h2>
             <p>
-              Welcome to MediBooker. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.
+              Welcome to Book Your Medical. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.
             </p>
 
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">2. Collection of Your Information</h2>
@@ -52,7 +53,7 @@ export default function PrivacyPage() {
             
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">5. Contact Us</h2>
             <p>
-                If you have questions or comments about this Privacy Policy, please contact us at: <a href="mailto:privacy@medibooker.com" className="text-primary hover:underline">privacy@medibooker.com</a>.
+                If you have questions or comments about this Privacy Policy, please contact us at: <a href="mailto:privacy@bookyourmedical.com" className="text-primary hover:underline">privacy@bookyourmedical.com</a>.
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
@@ -8,18 +9,18 @@ import { CookieBanner } from '@/components/layout/cookie-banner';
 
 export const metadata: Metadata = {
   title: {
-    default: 'MediBooker | Your Health, Simplified',
-    template: '%s | MediBooker',
+    default: 'Book Your Medical | Your Health, Simplified',
+    template: '%s | Book Your Medical',
   },
-  description: 'Easily book medical appointments online. Find doctors, clinics, and specialists near you with MediBooker.',
+  description: 'Easily book medical appointments online. Find doctors, clinics, and specialists near you with Book Your Medical.',
   keywords: ['medical booking', 'doctor appointment', 'online booking', 'healthcare'],
   openGraph: {
-    title: 'MediBooker | Your Health, Simplified',
-    description: 'Easily book medical appointments online. Find doctors, clinics, and specialists near you with MediBooker.',
+    title: 'Book Your Medical | Your Health, Simplified',
+    description: 'Easily book medical appointments online. Find doctors, clinics, and specialists near you with Book Your Medical.',
     type: 'website',
     locale: 'en_US',
     url: 'https://bookyourmedical.com',
-    siteName: 'MediBooker',
+    siteName: 'Book Your Medical',
   },
 };
 

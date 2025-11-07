@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import {
   Accordion,
@@ -8,7 +9,7 @@ import {
 
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions',
-  description: 'Find answers to common questions about MediBooker\'s services, booking process, and account management.',
+  description: 'Find answers to common questions about Book Your Medical\'s services, booking process, and account management.',
 };
 
 const faqs = [
@@ -17,19 +18,19 @@ const faqs = [
     answer: 'You can book an appointment in three simple steps: 1) Search for a doctor or service, 2) Choose an available time slot, and 3) Confirm your booking details. You will receive an instant confirmation via email and SMS.',
   },
   {
-    question: 'Is there a fee for using MediBooker?',
-    answer: 'No, MediBooker is a completely free service for patients. You only pay for the medical services you receive from the healthcare provider, as you normally would.',
+    question: 'Is there a fee for using Book Your Medical?',
+    answer: 'No, Book Your Medical is a completely free service for patients. You only pay for the medical services you receive from the healthcare provider, as you normally would.',
   },
   {
     question: 'Can I reschedule or cancel my appointment?',
-    answer: 'Yes, you can easily reschedule or cancel your appointments through your MediBooker account dashboard. Please be mindful of the clinic\'s cancellation policy, which is displayed during the booking process.',
+    answer: 'Yes, you can easily reschedule or cancel your appointments through your Book Your Medical account dashboard. Please be mindful of the clinic\'s cancellation policy, which is displayed during the booking process.',
   },
   {
-    question: 'Are the doctors on MediBooker verified?',
+    question: 'Are the doctors on Book Your Medical verified?',
     answer: 'Absolutely. We have a rigorous verification process for all healthcare providers on our platform. We verify their medical licenses, credentials, and experience to ensure you receive care from trusted professionals.',
   },
   {
-    question: 'How does MediBooker handle my personal data?',
+    question: 'How does Book Your Medical handle my personal data?',
     answer: 'We take your privacy very seriously. All your personal and health information is encrypted and stored securely, compliant with industry-standard data protection regulations. For more details, please read our Privacy Policy.',
   },
     {

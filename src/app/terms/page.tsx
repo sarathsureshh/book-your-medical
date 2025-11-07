@@ -1,3 +1,4 @@
+
 "use client";
 import { useState, useEffect } from 'react';
 
@@ -22,12 +23,12 @@ export default function TermsPage() {
           <div className="prose prose-lg dark:prose-invert max-w-none text-muted-foreground">
             <h2 className="font-headline text-2xl font-bold text-foreground">1. Agreement to Terms</h2>
             <p>
-              By using our website, MediBooker, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services. We may update these terms from time to time, and your continued use of the service constitutes acceptance of those changes.
+              By using our website, Book Your Medical, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services. We may update these terms from time to time, and your continued use of the service constitutes acceptance of those changes.
             </p>
 
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">2. Description of Service</h2>
             <p>
-              MediBooker provides a platform for users to find and book appointments with healthcare providers. We are not a healthcare provider ourselves. Any medical advice or services are provided by third-party professionals, and we are not responsible for their services or advice.
+              Book Your Medical provides a platform for users to find and book appointments with healthcare providers. We are not a healthcare provider ourselves. Any medical advice or services are provided by third-party professionals, and we are not responsible for their services or advice.
             </p>
             
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">3. User Responsibilities</h2>
@@ -37,7 +38,7 @@ export default function TermsPage() {
             
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">4. Limitation of Liability</h2>
             <p>
-              MediBooker shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the services.
+              Book Your Medical shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the services.
             </p>
 
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">5. Governing Law</h2>
@@ -47,7 +48,7 @@ export default function TermsPage() {
 
             <h2 className="font-headline text-2xl font-bold text-foreground mt-8">6. Contact Us</h2>
             <p>
-              If you have any questions about these Terms, please contact us at: <a href="mailto:legal@medibooker.com" className="text-primary hover:underline">legal@medibooker.com</a>.
+              If you have any questions about these Terms, please contact us at: <a href="mailto:legal@bookyourmedical.com" className="text-primary hover:underline">legal@bookyourmedical.com</a>.
             </p>
           </div>
         </div>

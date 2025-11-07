@@ -1,3 +1,4 @@
+
 import { Stethoscope } from 'lucide-react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
@@ -13,7 +14,7 @@ export function Logo({ className, inSheet }: { className?: string, inSheet?: boo
       )}
     >
       <Stethoscope className={cn('h-6 w-6', inSheet ? "h-7 w-7" : "h-6 w-6")} />
-      <span className={cn(inSheet ? "text-2xl" : "text-xl")}>MediBooker</span>
+      <span className={cn('whitespace-nowrap', inSheet ? "text-2xl" : "text-xl")}>Book Your Medical</span>
     </Link>
   );
 }

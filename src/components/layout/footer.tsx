@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
 import { Logo } from '@/components/logo';
@@ -65,7 +66,7 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} MediBooker. All rights reserved.
+            &copy; {new Date().getFullYear()} Book Your Medical. All rights reserved.
           </p>
           <div className="flex space-x-4">
             {socialLinks.map(({ icon: Icon, href, label }) => (
