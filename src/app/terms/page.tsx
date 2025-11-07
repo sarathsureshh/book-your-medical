@@ -1,11 +1,5 @@
 "use client";
 import { useState, useEffect } from 'react';
-import type { Metadata } from 'next';
-
-export const metadata: Metadata = {
-  title: 'Terms of Service',
-  description: 'Review the Terms of Service for using the MediBooker platform. Your use of our services is subject to these terms.',
-};
 
 export default function TermsPage() {
     const [lastUpdated, setLastUpdated] = useState('');
