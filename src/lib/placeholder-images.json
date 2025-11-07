@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A welcoming medical professional in a bright clinic.",
+      "imageUrl": "https://images.unsplash.com/photo-1666886573230-2b730505f298?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTc2MjQyMzI3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical professional"
+    },
+    {
+      "id": "team-1",
+      "description": "Portrait of a friendly doctor.",
+      "imageUrl": "https://images.unsplash.com/photo-1612531385446-f7e6d131e1d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkb2N0b3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI0MjQ1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor portrait"
+    },
+    {
+      "id": "team-2",
+      "description": "Portrait of a caring nurse.",
+      "imageUrl": "https://images.unsplash.com/photo-1623854767648-e7bb8009f0db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXJzZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjQ4MjE4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse portrait"
+    },
+    {
+      "id": "team-3",
+      "description": "Portrait of a professional surgeon.",
+      "imageUrl": "https://images.unsplash.com/photo-1753288695368-ee8f41681243?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdXJnZW9uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyNDg1MTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surgeon portrait"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "A smiling person giving a testimonial.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc2MjQwNTcyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "A happy person.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjI0ODUxODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy person"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Face of a satisfied customer.",
+      "imageUrl": "https://images.unsplash.com/photo-1693039537350-3bba6975add7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MjQyMTc3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "service-1",
+      "description": "Image representing a dental checkup service.",
+      "imageUrl": "https://images.unsplash.com/photo-1758205308106-5760d0227cc7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZW50YWwlMjBjaGVja3VwfGVufDB8fHx8MTc2MjQzODc2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental checkup"
+    },
+    {
+      "id": "service-2",
+      "description": "Image representing an eye exam service.",
+      "imageUrl": "https://images.unsplash.com/photo-1576210117723-cd06449a467d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxleWUlMjBleGFtfGVufDB8fHx8MTc2MjQyNDY3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eye exam"
+    },
+    {
+      "id": "service-3",
+      "description": "Image representing a heart health service.",
+      "imageUrl": "https://images.unsplash.com/photo-1460672985063-6764ac8b9c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFydCUyMGhlYWx0aHxlbnwwfHx8fDE3NjIzODk1NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heart health"
+    },
+    {
+      "id": "service-4",
+      "description": "Image representing a physiotherapy session.",
+      "imageUrl": "https://images.unsplash.com/photo-1522845052468-8b871a6176e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaHlzaW90aGVyYXB5JTIwcGh5c2ljYWx8ZW58MHx8fHwxNzYyNDg1MTg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "physiotherapy physical"
+    },
+    {
+      "id": "service-5",
+      "description": "Image representing a general health consultation.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462321-9b6c98c40f7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoZWFsdGglMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzYyNDMxNzkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health consultation"
+    },
+    {
+      "id": "service-6",
+      "description": "Image representing pediatric care.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462482-2b6ccbaefa6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWRpYXRyaWMlMjBjYXJlfGVufDB8fHx8MTc2MjQ4NTE4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pediatric care"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A diverse team of medical professionals posing together.",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwdGVhbXxlbnwwfHx8fDE3NjI0ODUxODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical team"
+    },
+    {
+      "id": "404-image",
+      "description": "A lost stethoscope.",
+      "imageUrl": "https://images.unsplash.com/photo-1641877492086-771bc14a8e5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWRpY2FsJTIwZXF1aXBtZW50fGVufDB8fHx8MTc2MjQzOTk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical equipment"
+    }
+  ]
 }
