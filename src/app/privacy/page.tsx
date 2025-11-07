@@ -1,3 +1,5 @@
+"use client";
+import { useState, useEffect } from 'react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -6,12 +8,18 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
+    const [lastUpdated, setLastUpdated] = useState('');
+
+    useEffect(() => {
+        setLastUpdated(new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }));
+    }, []);
+
   return (
     <div className="bg-background">
       <header className="py-16 md:py-24 bg-secondary">
         <div className="container px-4 md:px-6 text-center">
           <h1 className="font-headline text-4xl md:text-5xl font-bold">Privacy Policy</h1>
-          <p className="mt-4 text-muted-foreground">Last updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
+          {lastUpdated && <p className="mt-4 text-muted-foreground">Last updated: {lastUpdated}</p>}
         </div>
       </header>
       
