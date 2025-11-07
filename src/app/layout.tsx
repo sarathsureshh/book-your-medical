@@ -4,7 +4,6 @@ import './globals.css';
 import { cn } from '@/lib/utils';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
-import { Toaster } from '@/components/ui/toaster';
 import { CookieBanner } from '@/components/layout/cookie-banner';
 
 export const metadata: Metadata = {
@@ -46,7 +45,6 @@ export default function RootLayout({
         </main>
         <Footer />
         <CookieBanner />
-        <Toaster />
       </body>
     </html>
   );
